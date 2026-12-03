@@ -5,10 +5,10 @@
     "X",
     "O",
     "O",
-    "",
+    "X",
     "",
     "X",
-    ""
+    "O"
   ],
   "status": "playing",
   "moves": [
@@ -35,6 +35,14 @@
     {
       "by": "bot",
       "cell": 3
+    },
+    {
+      "by": "nomiumgames",
+      "cell": 5
+    },
+    {
+      "by": "bot",
+      "cell": 8
     }
   ],
   "players": [

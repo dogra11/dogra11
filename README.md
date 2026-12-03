@@ -29,8 +29,8 @@
 <!-- TTT:START -->
 <p align="center">
 <img src="assets/ttt/x.svg" width="96" alt="X"><img src="assets/ttt/o.svg" width="96" alt="O"><img src="assets/ttt/x.svg" width="96" alt="X"><br>
-<img src="assets/ttt/o.svg" width="96" alt="O"><img src="assets/ttt/o.svg" width="96" alt="O"><a href="https://github.com/dogra11/dogra11/issues/new?title=ttt%7Cmove%7C5&body=Just%20click%20**Create**%20below%20-%20the%20bot%20will%20play%20its%20move%20in%20a%20few%20seconds%20and%20update%20the%20board.%20%F0%9F%8E%AE"><img src="assets/ttt/empty.svg" width="96" alt="play square 6"></a><br>
-<a href="https://github.com/dogra11/dogra11/issues/new?title=ttt%7Cmove%7C6&body=Just%20click%20**Create**%20below%20-%20the%20bot%20will%20play%20its%20move%20in%20a%20few%20seconds%20and%20update%20the%20board.%20%F0%9F%8E%AE"><img src="assets/ttt/empty.svg" width="96" alt="play square 7"></a><img src="assets/ttt/x.svg" width="96" alt="X"><a href="https://github.com/dogra11/dogra11/issues/new?title=ttt%7Cmove%7C8&body=Just%20click%20**Create**%20below%20-%20the%20bot%20will%20play%20its%20move%20in%20a%20few%20seconds%20and%20update%20the%20board.%20%F0%9F%8E%AE"><img src="assets/ttt/empty.svg" width="96" alt="play square 9"></a>
+<img src="assets/ttt/o.svg" width="96" alt="O"><img src="assets/ttt/o.svg" width="96" alt="O"><img src="assets/ttt/x.svg" width="96" alt="X"><br>
+<a href="https://github.com/dogra11/dogra11/issues/new?title=ttt%7Cmove%7C6&body=Just%20click%20**Create**%20below%20-%20the%20bot%20will%20play%20its%20move%20in%20a%20few%20seconds%20and%20update%20the%20board.%20%F0%9F%8E%AE"><img src="assets/ttt/empty.svg" width="96" alt="play square 7"></a><img src="assets/ttt/x.svg" width="96" alt="X"><img src="assets/ttt/o.svg" width="96" alt="O">
 </p>
 
 <p align="center"><b>Your turn!</b> Click an empty tile.<br><sub>🏆 Visitors 1 · 🤖 Bot 0 · 🤝 Draws 1 &nbsp;|&nbsp; recent: 🏆 @Kanishk-create won · 🤝 @dogra11 drew</sub></p>

@@ -3,11 +3,11 @@
     "X",
     "O",
     "X",
-    "",
+    "O",
     "O",
     "",
     "",
-    "",
+    "X",
     ""
   ],
   "status": "playing",
@@ -27,6 +27,14 @@
     {
       "by": "bot",
       "cell": 1
+    },
+    {
+      "by": "nomiumgames",
+      "cell": 7
+    },
+    {
+      "by": "bot",
+      "cell": 3
     }
   ],
   "players": [

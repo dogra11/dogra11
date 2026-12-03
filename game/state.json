@@ -1,18 +1,29 @@
 {
   "board": [
+    "X",
     "",
     "",
     "",
-    "",
-    "",
+    "O",
     "",
     "",
     "",
     ""
   ],
   "status": "playing",
-  "moves": [],
-  "players": [],
+  "moves": [
+    {
+      "by": "nomiumgames",
+      "cell": 0
+    },
+    {
+      "by": "bot",
+      "cell": 4
+    }
+  ],
+  "players": [
+    "nomiumgames"
+  ],
   "stats": {
     "visitors": 1,
     "bot": 0,

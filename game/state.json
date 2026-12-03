@@ -1,8 +1,8 @@
 {
   "board": [
     "X",
-    "",
-    "",
+    "O",
+    "X",
     "",
     "O",
     "",
@@ -19,6 +19,14 @@
     {
       "by": "bot",
       "cell": 4
+    },
+    {
+      "by": "nomiumgames",
+      "cell": 2
+    },
+    {
+      "by": "bot",
+      "cell": 1
     }
   ],
   "players": [

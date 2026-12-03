@@ -1,49 +1,18 @@
 {
   "board": [
-    "X",
-    "O",
     "",
-    "O",
-    "O",
     "",
-    "X",
-    "X",
-    "X"
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
   ],
-  "status": "visitors",
-  "moves": [
-    {
-      "by": "Kanishk-create",
-      "cell": 6
-    },
-    {
-      "by": "bot",
-      "cell": 1
-    },
-    {
-      "by": "Kanishk-create",
-      "cell": 0
-    },
-    {
-      "by": "bot",
-      "cell": 3
-    },
-    {
-      "by": "Kanishk-create",
-      "cell": 8
-    },
-    {
-      "by": "bot",
-      "cell": 4
-    },
-    {
-      "by": "Kanishk-create",
-      "cell": 7
-    }
-  ],
-  "players": [
-    "Kanishk-create"
-  ],
+  "status": "playing",
+  "moves": [],
+  "players": [],
   "stats": {
     "visitors": 1,
     "bot": 0,

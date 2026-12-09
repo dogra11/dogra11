@@ -1,58 +1,18 @@
 {
   "board": [
-    "X",
-    "O",
-    "X",
-    "O",
-    "O",
-    "X",
-    "X",
-    "X",
-    "O"
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
   ],
-  "status": "draw",
-  "moves": [
-    {
-      "by": "nomiumgames",
-      "cell": 0
-    },
-    {
-      "by": "bot",
-      "cell": 4
-    },
-    {
-      "by": "nomiumgames",
-      "cell": 2
-    },
-    {
-      "by": "bot",
-      "cell": 1
-    },
-    {
-      "by": "nomiumgames",
-      "cell": 7
-    },
-    {
-      "by": "bot",
-      "cell": 3
-    },
-    {
-      "by": "nomiumgames",
-      "cell": 5
-    },
-    {
-      "by": "bot",
-      "cell": 8
-    },
-    {
-      "by": "Kanishk-create",
-      "cell": 6
-    }
-  ],
-  "players": [
-    "nomiumgames",
-    "Kanishk-create"
-  ],
+  "status": "playing",
+  "moves": [],
+  "players": [],
   "stats": {
     "visitors": 1,
     "bot": 0,

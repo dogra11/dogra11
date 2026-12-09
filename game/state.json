@@ -6,11 +6,11 @@
     "O",
     "O",
     "X",
-    "",
+    "X",
     "X",
     "O"
   ],
-  "status": "playing",
+  "status": "draw",
   "moves": [
     {
       "by": "nomiumgames",
@@ -43,17 +43,30 @@
     {
       "by": "bot",
       "cell": 8
+    },
+    {
+      "by": "Kanishk-create",
+      "cell": 6
     }
   ],
   "players": [
-    "nomiumgames"
+    "nomiumgames",
+    "Kanishk-create"
   ],
   "stats": {
     "visitors": 1,
     "bot": 0,
-    "draws": 1
+    "draws": 2
   },
   "history": [
+    {
+      "result": "draw",
+      "players": [
+        "nomiumgames",
+        "Kanishk-create"
+      ],
+      "date": "2026-12-09"
+    },
     {
       "result": "visitors",
       "players": [

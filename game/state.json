@@ -7,10 +7,10 @@
     "O",
     "O",
     "X",
-    "",
+    "X",
     "X"
   ],
-  "status": "playing",
+  "status": "visitors",
   "moves": [
     {
       "by": "Kanishk-create",
@@ -35,17 +35,28 @@
     {
       "by": "bot",
       "cell": 5
+    },
+    {
+      "by": "Kanishk-create",
+      "cell": 7
     }
   ],
   "players": [
     "Kanishk-create"
   ],
   "stats": {
-    "visitors": 1,
+    "visitors": 2,
     "bot": 0,
     "draws": 2
   },
   "history": [
+    {
+      "result": "visitors",
+      "players": [
+        "Kanishk-create"
+      ],
+      "date": "2026-12-09"
+    },
     {
       "result": "draw",
       "players": [

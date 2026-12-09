@@ -5,10 +5,10 @@
     "X",
     "",
     "O",
-    "",
+    "O",
     "X",
     "",
-    ""
+    "X"
   ],
   "status": "playing",
   "moves": [
@@ -27,6 +27,14 @@
     {
       "by": "bot",
       "cell": 0
+    },
+    {
+      "by": "Kanishk-create",
+      "cell": 8
+    },
+    {
+      "by": "bot",
+      "cell": 5
     }
   ],
   "players": [
